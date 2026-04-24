@@ -1,0 +1,55 @@
+name: cantine_rfid
+description: Application étudiante pour cantine scolaire RFID
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP REST API
+  http: ^1.2.1
+
+  # WebSocket (remplace Firebase RTDB direct)
+  web_socket_channel: ^2.4.5
+
+  # State management
+  provider: ^6.1.1
+
+  # Stockage local (JWT token)
+  shared_preferences: ^2.2.2
+
+  # UI & animations
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.1.0
+  lottie: ^3.0.0
+  shimmer: ^3.0.0
+
+  # Graphiques (statistiques)
+  fl_chart: ^0.66.2
+
+  # Notifications (FCM optionnel)
+  firebase_core: ^2.24.2
+  firebase_messaging: ^14.7.10
+  flutter_local_notifications: ^16.3.0
+
+  # Audio feedback
+  audioplayers: ^5.2.1
+
+  # Internationalisation
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+    - assets/animations/
+    - assets/images/
